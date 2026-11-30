@@ -250,11 +250,8 @@ document.addEventListener("DOMContentLoaded", function () {
     // Tab configuration in correct sequence
     const tabLinks = [
         { id: "tab-link-testthing", tab: "tab-testthing" },
-        { id: "tab-link-smartcoffee", tab: "tab-smartcoffee" },
         { id: "tab-link-counter", tab: "tab-counter" },
-{ id: "tab-link-testthing", tab: "tab-testthing" },
-{ id: "tab-link-counter", tab: "tab-counter" },
-{ id: "tab-link-custom", tab: "tab-custom" },
+        { id: "tab-link-custom", tab: "tab-custom" },
     ];
 
     const tdInput = document.getElementById("td_addr");
