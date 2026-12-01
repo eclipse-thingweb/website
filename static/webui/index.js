@@ -237,6 +237,7 @@ var helpers = new WoT.Core.Helpers(servient);
 // Tab configuration
 const TD_URLS = {
     testthing: "https://plugfest.thingweb.io/http-data-schema-thing",
+    smartcoffee: "https://plugfest.thingweb.io/smart-home-simple-coffee-machine",
     counter: "https://plugfest.thingweb.io/counter",
 };
 
@@ -250,6 +251,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // Tab configuration in correct sequence
     const tabLinks = [
         { id: "tab-link-testthing", tab: "tab-testthing" },
+        { id: "tab-link-smartcoffee", tab: "tab-smartcoffee" },
         { id: "tab-link-counter", tab: "tab-counter" },
         { id: "tab-link-custom", tab: "tab-custom" },
     ];
