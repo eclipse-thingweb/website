@@ -13,6 +13,18 @@ jobs:
         steps:
             - name: Checkout
               uses: actions/checkout@v4
+            - name: Checkout ui-wot
+              uses: actions/checkout@v4
+              with:
+                  repository: eclipse-thingweb/ui-wot
+                  path: ui-wot
+            - name: Build ui-wot generator
+              run: |
+                  cd ui-wot
+                  npm ci
+                  npm run build
+            - name: Copy ui-wot generator to static
+              run: cp -r ui-wot/packages/generator/dist static/ui-wot
             - name: Install
               run: npm ci
             - name: Build
