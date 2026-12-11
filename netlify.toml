@@ -1,0 +1,3 @@
+[build]
+  command = "git clone https://github.com/eclipse-thingweb/ui-wot.git && cd ui-wot && npm install && npm run build && cd .. && cp -r ui-wot/packages/generator/dist static/ui-wot && npm install && npm run build"
+  publish = "build"
