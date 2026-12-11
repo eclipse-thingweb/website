@@ -12,6 +12,9 @@
 docs/*
 !docs/introduction.md
 
+# ui-wot generator (built during CI from eclipse-thingweb/ui-wot)
+/static/ui-wot
+
 # Misc
 .DS_Store
 .env.local
