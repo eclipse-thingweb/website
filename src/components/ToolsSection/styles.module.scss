@@ -19,7 +19,7 @@
         margin-top: 5rem;
         display: grid;
         grid-template-columns: 1fr;
-        grid-template-rows: repeat(7, 16rem);
+        grid-template-rows: repeat(8, 16rem);
         grid-template-areas:
             "node-wot"
             "dart-wot"
@@ -27,6 +27,7 @@
             "td-playground"
             "td-tools"
             "td-code"
+            "wotpy"
             "wam";
         gap: 1rem;
 
@@ -138,6 +139,10 @@
         .wam {
             grid-area: wam;
         }
+
+        .wotpy {
+            grid-area: wotpy;
+        }
     }
 }
 
@@ -164,12 +169,13 @@
     .toolsSection {
         &__tools {
             grid-template-columns: repeat(2, 1fr);
-            grid-template-rows: repeat(4, 16rem);
+            grid-template-rows: repeat(5, 16rem);
             grid-template-areas:
                 "node-wot node-wot"
                 "dart-wot domus-tdd"
                 "td-playground td-tools"
-                "wam td-code";
+                "wam td-code"
+                "wotpy wotpy";
         }
     }
 }
@@ -178,12 +184,13 @@
     .toolsSection {
         &__tools {
             grid-template-columns: repeat(3, 1fr);
-            grid-template-rows: repeat(4, 15rem);
+            grid-template-rows: repeat(5, 15rem);
             grid-template-areas:
                 "node-wot td-code dart-wot"
                 "node-wot domus-tdd dart-wot"
                 "wam domus-tdd td-playground"
-                "td-tools td-tools td-playground";
+                "td-tools td-tools td-playground"
+                "wotpy wotpy wotpy";
         }
     }
 }

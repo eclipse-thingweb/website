@@ -47,6 +47,16 @@ export default function ToolsSection() {
                         gridAreaClass={styles.dartWot}
                     />
 
+                    {/* wotpy */}
+                    <ToolCard
+                        icon={faCode}
+                        title="wotpy"
+                        description="A WoT runtime in Python for Thing and Consumer applications."
+                        docLink="https://eclipse-thingweb.github.io/wotpy/"
+                        githubRepo="eclipse-thingweb/wotpy"
+                        gridAreaClass={styles.wotpy}
+                    />
+
                     {/* wam */}
                     <ToolCard
                         icon={faLaptopCode}
